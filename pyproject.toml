@@ -137,7 +137,7 @@ include-package-data = true
 zip-safe = false
 
 [tool.pytest.ini_options]
-addopts = "-s --cov=mineru --cov-report html"
+addopts = "-s --cov=mineru --cov-report=html"
 
 [tool.coverage.run]
 command_line = "-m pytest tests/unittest/test_e2e.py"

@@ -241,7 +241,7 @@ def assert_content(content_path):
                 type_set.add("image")
                 assert (
                     content_dict["image_caption"][0].strip().lower()
-                    == "Figure 1: Figure Caption".lower()
+                    == "Figure 1: Figure Caption.".lower()
                 )
             # 表格校验，校验 Caption，表格格式和表格内容
             case "table":
